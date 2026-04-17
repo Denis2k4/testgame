@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contra Game - Level 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="hud">
+            <div class="score">
+                <span>Điểm:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="health">
+                <span>Máu:</span>
+                <span id="health">100</span> / 100
+            </div>
+            <div class="lives">
+                <span>Mạng:</span>
+                <span id="lives">3</span>
+            </div>
+            <div class="level">
+                <span>Màn:</span>
+                <span id="level">1</span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="1000" height="600"></canvas>
+        <div class="info">
+            <p>⬅️ A/D ➡️ Di chuyển | Space: Nhảy | ⬆️⬇️ W/S: Căng gương | J: Bắn | Đánh bại Boss để chiến thắng!</p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

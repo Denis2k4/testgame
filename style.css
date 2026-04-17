@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.hud {
+    background: #1a1a1a;
+    color: #00ff00;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-around;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Courier New', monospace;
+    border-bottom: 3px solid #00ff00;
+}
+
+.hud > div {
+    display: flex;
+    gap: 10px;
+    padding: 5px 15px;
+    border: 2px solid #00ff00;
+    background: rgba(0, 255, 0, 0.1);
+}
+
+.hud span:first-child {
+    color: #00ff00;
+    text-shadow: 0 0 5px #00ff00;
+}
+
+#gameCanvas {
+    display: block;
+    background: linear-gradient(to bottom, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+    border: none;
+    image-rendering: pixelated;
+}
+
+.info {
+    background: #1a1a1a;
+    color: #00ff00;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 13px;
+    border-top: 2px solid #00ff00;
+    font-family: 'Courier New', monospace;
+    text-shadow: 0 0 3px #00ff00;
+}
+
+.info p {
+    margin: 0;
+}
